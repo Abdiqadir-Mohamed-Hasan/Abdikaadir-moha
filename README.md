@@ -1,10 +1,10 @@
 <!-- HEADER WITH ANIMATED GRADIENT -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Abdikaadir%20Mohamed%20Hassan&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20UI/UX%20Designer%20%7C%20System%20Analyst&descSize=20&descAlignY=65" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Abdiqadir%20Mohamed%20Hassan&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20UI/UX%20Designer%20%7C%20System%20Analyst&descSize=20&descAlignY=65" />
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&height=50&lines=%F0%9F%91%8B+Hello,+I'm+Abdikaadir+Mohamed+Hassan;Developer;UI%2FUX+Designer;System+Analyst;Creative+Problem+Solver;Always+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&height=50&lines=%F0%9F%91%8B+Hello,+I'm+Abdiqadir+Mohamed+Hassan;Developer;UI%2FUX+Designer;System+Analyst;Creative+Problem+Solver;Always+Learning" alt="Typing SVG" />
 </h1>
 
 <div align="center">
