@@ -71,7 +71,7 @@ I build high‑performance web applications with clean front‑ends and robust b
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=abdikaadir-moha&theme=radical&border_radius=20&background=0D1117&border=00BFFF&stroke=00BFFF&ring=00BFFF&fire=FF6B6B&currStreakNum=FFFFFF&sideNums=00BFFF&currStreakLabel=00BFFF&dates=8B949E" />
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Abdiqadir-Mohamed-Hasan&theme=radical&border_radius=20&background=0D1117&border=00BFFF&stroke=00BFFF&ring=00BFFF&fire=FF6B6B&currStreakNum=FFFFFF&sideNums=00BFFF&currStreakLabel=00BFFF&dates=8B949E" />
 </div>
 
 <br />
